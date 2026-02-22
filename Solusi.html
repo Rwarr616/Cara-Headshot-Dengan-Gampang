@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blaze Gaming</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #1a0027 0%, #0a0012 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        /* Halaman Pertama */
+        #page1 {
+            text-align: center;
+            padding-top: 80px;
+        }
+        .title {
+            text-align: left;
+            font-size: 3em;
+            font-weight: bold;
+            color: #ff47ff;
+            text-shadow: 0 0 15px #ff00ff, 0 0 30px #ff00ff50;
+            margin-bottom: 40px;
+            letter-spacing: 2px;
+        }
+        .message {
+            font-size: 1.2em;
+            margin: 20px 0;
+            white-space: pre-line;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 5px solid #ff47ff;
+            box-shadow: 0 0 20px rgba(255, 71, 255, 0.2);
+        }
+        .link-btn {
+            display: inline-block;
+            margin: 30px 0;
+            padding: 15px 35px;
+            background: linear-gradient(90deg, #ff47ff 0%, #8a2be2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.3em;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 0 20px rgba(255, 71, 255, 0.5);
+            transition: all 0.3s ease;
+        }
+        .link-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(255, 71, 255, 0.8);
+        }
+        /* Halaman Kedua */
+        #page2 {
+            display: none;
+            padding-top: 40px;
+        }
+        .content-title {
+            font-size: 2.2em;
+            font-weight: bold;
+            margin-bottom: 25px;
+            color: #ff47ff;
+            text-shadow: 0 0 10px #ff00ff;
+            text-align: center;
+            border-bottom: 2px solid #8a2be2;
+            padding-bottom: 10px;
+        }
+        .intro-text {
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .section {
+            margin: 25px 0;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(138, 43, 226, 0.2);
+            transition: all 0.3s ease;
+        }
+        .section:hover {
+            box-shadow: 0 0 25px rgba(138, 43, 226, 0.4);
+        }
+        .section h3 {
+            font-size: 1.4em;
+            color: #ff9dff;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        .section h3::before {
+            content: "⚡";
+            margin-right: 10px;
+        }
+        .section ul {
+            margin-left: 35px;
+            margin-top: 10px;
+        }
+        .section li {
+            margin: 8px 0;
+            color: #e0e0e0;
+        }
+        .tips {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #8a2be2;
+            background: rgba(255, 71, 255, 0.05);
+            border-radius: 15px;
+            padding: 20px;
+        }
+        .tips h3 {
+            color: #ff9dff;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Halaman Pertama -->
+        <div id="page1">
+            <div class="title">Blaze Gaming</div>
+            <div class="message">
+Rahasia Headshot
+Buat kalian yang belum bisa headshot atau selalu nembak angin gua punya solusinya
+            </div>
+            <a href="#page2" class="link-btn">Solusinya</a>
+        </div>
+
+        <!-- Halaman Kedua -->
+        <div id="page2">
+            <div class="content-title">Solusi Gampang Headshot</div>
+            <p class="intro-text">Cara paling gampang untuk melakukan headshot (terutama di game seperti Free Fire) adalah dengan mengombinasikan pengaturan sensitivitas yang tepat dan teknik tarikan tombol tembak (drag shoot).</p>
+            
+            <p style="margin-bottom: 20px; font-weight: 500;">Berikut adalah langkah-langkah praktisnya:</p>
+            
+            <div class="section">
+                <h3>1. Pengaturan Sensitivitas (Auto Headshot)</h3>
+                <p>Gunakan pengaturan yang membuat pergerakan layar lebih ringan sehingga bidikan mudah naik ke arah kepala lawan. Rekomendasi pengaturan terbaru 2026 menurut Lapakgaming:</p>
+                <ul>
+                    <li>Lihat Sekeliling (General): 90 - 100 (agar licin saat mengarahkan aim).</li>
+                    <li>Red Dot Sight: 85 - 95.</li>
+                    <li>2x Scope: 80 - 90.</li>
+                    <li>4x Scope: 80 - 85.</li>
+                    <li>Aim Precision: Pastikan diatur ke Default agar fitur auto aim aktif menempel ke badan musuh sebelum ditarik ke kepala Jetex.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>2. Teknik Drag Shoot (Tarik Tombol Tembak)</h3>
+                <p>Ini adalah teknik kunci tanpa menggunakan cheat. Saat menembak, jangan hanya menekan tombol, tetapi geser tombol tembak ke arah atas dengan cepat.</p>
+                <ul>
+                    <li>Jika musuh diam: Tarik lurus ke atas.</li>
+                    <li>Jika musuh bergerak: Tarik tombol tembak secara diagonal mengikuti arah lari musuh.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>3. Pengaturan DPI (Opsional)</h3>
+                <p>Meningkatkan DPI (Dots Per Inch) pada pengaturan developer HP Android dapat membuat layar jauh lebih responsif, sehingga tarikan headshot terasa lebih ringan Topupgim. Namun, jangan mengaturnya terlalu tinggi agar HP tidak error.</p>
+            </div>
+
+            <div class="section">
+                <h3>4. Gunakan Karakter Pendukung</h3>
+                <p>Beberapa karakter memiliki skill yang meningkatkan akurasi atau stabilitas tembakan, yang mempermudah mendapatkan aim merah (indikator tepat di kepala) Tokopedia.</p>
+            </div>
+
+            <div class="tips">
+                <h3>Tips Tambahan:</h3>
+                <ul>
+                    <li>Posisi Crosshair: Letakkan titik tengah bidikan sedikit di bawah leher atau di dada musuh sebelum melakukan drag up.</li>
+                    <li>Latihan di Training Ground: Gunakan mode latihan untuk membiasakan kecepatan jari dalam menarik tombol tembak.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Fungsi untuk berpindah halaman
+        document.querySelector('.link-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById('page1').style.display = 'none';
+            document.getElementById('page2').style.display = 'block';
+            // Scroll ke atas halaman kedua
+            window.scrollTo(0, 0);
+        });
+    </script>
+</body>
+</html>
